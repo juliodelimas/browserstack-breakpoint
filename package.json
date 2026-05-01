@@ -4,7 +4,9 @@
   "description": "E-commerce REST API with JWT authentication and checkout rules.",
   "main": "src/server.js",
   "scripts": {
-    "start": "node src/server.js"
+    "start": "node src/server.js",
+    "test": "npm run test:path-coverage",
+    "test:path-coverage": "mocha \"test/pathCoverage/**/*.spec.js\" --reporter mochawesome --reporter-options reportDir=mochawesome-report,reportFilename=path-coverage,overwrite=true,html=true,json=true"
   },
   "repository": {
     "type": "git",
@@ -24,5 +26,11 @@
     "jsonwebtoken": "^9.0.3",
     "swagger-ui-express": "^5.0.1",
     "yamljs": "^0.3.0"
+  },
+  "devDependencies": {
+    "chai": "^6.2.2",
+    "mocha": "^11.7.5",
+    "mochawesome": "^7.1.4",
+    "supertest": "^7.2.2"
   }
 }
