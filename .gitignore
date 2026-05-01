@@ -5,3 +5,8 @@ yarn-debug.log*
 yarn-error.log*
 .DS_Store
 mochawesome-report/
+coverage/
+.nyc_output/
+dist/
+build/
+*.log
